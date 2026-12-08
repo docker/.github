@@ -3,7 +3,7 @@
   <img src="next-gh.png" alt="Docker banner" />
 </p>
 
-## Whalecome to Docker!
+## Welcome to Docker!
 
 Docker helps developers build, share, run, and verify applications anywhere —
 without tedious environment configuration or management. This GitHub
